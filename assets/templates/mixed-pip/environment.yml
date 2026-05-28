@@ -1,0 +1,13 @@
+name: myapp
+dependencies:
+  - python=3.11
+  - pip
+  # Conda packages
+  - numpy
+  - pandas
+  - scikit-learn
+  # Pip packages (nested under dependencies)
+  - pip:
+    - fastapi
+    - uvicorn
+    - pydantic

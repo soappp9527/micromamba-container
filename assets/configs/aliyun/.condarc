@@ -1,0 +1,5 @@
+channels:
+  - https://mirrors.aliyun.com/anaconda/cloud/conda-forge
+  - https://mirrors.aliyun.com/anaconda/cloud/bioconda
+show_channel_urls: true
+channel_priority: strict

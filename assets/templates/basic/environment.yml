@@ -1,0 +1,6 @@
+name: myapp
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scikit-learn

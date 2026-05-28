@@ -1,0 +1,11 @@
+name: myapp
+dependencies:
+  - python=3.11
+  - nodejs=20
+  - npm
+  # Python packages
+  - numpy
+  - pandas
+  - pip
+  - pip:
+    - pyarrow

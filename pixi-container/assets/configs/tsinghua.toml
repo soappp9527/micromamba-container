@@ -1,0 +1,17 @@
+# Tsinghua mirrors for users in China
+
+[mirrors]
+# Conda-forge mirror
+"https://prefix.dev/conda-forge" = ["https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/conda-forge/"]
+"https://conda.anaconda.org/conda-forge" = ["https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/conda-forge/"]
+
+# Bioconda mirror
+"https://prefix.dev/bioconda" = ["https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/bioconda/"]
+"https://conda.anaconda.org/bioconda" = ["https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/bioconda/"]
+
+# PyPI mirrors (both index and package download)
+"https://pypi.org/simple" = ["https://pypi.tuna.tsinghua.edu.cn/simple"]
+"https://files.pythonhosted.org/packages" = ["https://pypi.tuna.tsinghua.edu.cn/packages"]
+
+[pypi-config]
+index-url = "https://pypi.tuna.tsinghua.edu.cn/simple"

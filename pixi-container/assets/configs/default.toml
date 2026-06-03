@@ -1,0 +1,4 @@
+# Default configuration - no mirror overrides
+# Uses pixi's default sources: prefix.dev for conda, PyPI for Python packages
+
+# Empty file means default behavior

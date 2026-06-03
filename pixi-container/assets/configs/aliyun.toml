@@ -1,0 +1,17 @@
+# Aliyun mirrors for users in China
+
+[mirrors]
+# Conda-forge mirror
+"https://prefix.dev/conda-forge" = ["https://mirrors.aliyun.com/anaconda/cloud/conda-forge/"]
+"https://conda.anaconda.org/conda-forge" = ["https://mirrors.aliyun.com/anaconda/cloud/conda-forge/"]
+
+# Bioconda mirror
+"https://prefix.dev/bioconda" = ["https://mirrors.aliyun.com/anaconda/cloud/bioconda/"]
+"https://conda.anaconda.org/bioconda" = ["https://mirrors.aliyun.com/anaconda/cloud/bioconda/"]
+
+# PyPI mirrors
+"https://pypi.org/simple" = ["https://mirrors.aliyun.com/pypi/simple/"]
+"https://files.pythonhosted.org/packages" = ["https://mirrors.aliyun.com/pypi/packages/"]
+
+[pypi-config]
+index-url = "https://mirrors.aliyun.com/pypi/simple/"
